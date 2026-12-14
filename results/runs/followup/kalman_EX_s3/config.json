@@ -1,0 +1,18 @@
+{
+ "data": "C:\\data\\res_study_data",
+ "alg": "kalman",
+ "inputs": "E,X",
+ "seed": 3,
+ "epochs": 30,
+ "batch": 16,
+ "crop": 4.0,
+ "n_train": 0,
+ "n_val": 200,
+ "lr": 0.001,
+ "patience": 5,
+ "workers": 4,
+ "out": "C:\\data\\res_study_runs\\followup",
+ "name": "kalman_EX_s3",
+ "params": 996514,
+ "device": "cuda"
+}

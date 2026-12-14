@@ -1,0 +1,19 @@
+followup started Thu 12/03/2026 19:51:18.19 
+train seed 2 nslms E,X exit 0 Thu 12/03/2026 20:17:48.28 
+train seed 2 nslms E,D exit 0 Thu 12/03/2026 20:35:04.45 
+train seed 2 kalman E,X exit 0 Thu 12/03/2026 20:52:26.36 
+train seed 2 kalman E,D exit 0 Thu 12/03/2026 21:06:00.16 
+train seed 2 wrls E,X exit 0 Thu 12/03/2026 21:23:08.26 
+train seed 2 wrls E,D exit 0 Thu 12/03/2026 21:48:10.33 
+train seed 3 nslms E,X exit 0 Thu 12/03/2026 22:01:02.64 
+train seed 3 nslms E,D exit 0 Thu 12/03/2026 22:22:02.78 
+train seed 3 kalman E,X exit 0 Thu 12/03/2026 22:42:01.21 
+train seed 3 kalman E,D exit 0 Thu 12/03/2026 22:58:31.30 
+train seed 3 wrls E,X exit 0 Thu 12/03/2026 23:10:47.02 
+train seed 3 wrls E,D exit 0 Thu 12/03/2026 23:23:31.37 
+kalmandtd data done Thu 12/03/2026 23:23:31.38 
+train seed 0 kalmandtd E,X exit 0 Thu 12/03/2026 23:40:09.42 
+train seed 0 kalmandtd E,D exit 0 Thu 12/03/2026 23:57:04.12 
+train seed 1 kalmandtd E,X exit 0 Fri 12/04/2026  0:15:27.33 
+train seed 1 kalmandtd E,D exit 0 Fri 12/04/2026  0:24:05.23 
+followup ALL DONE Fri 12/04/2026  1:05:20.96 

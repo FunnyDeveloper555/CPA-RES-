@@ -1,0 +1,63 @@
+nlms    {"mu": 0.05}                     mean FE-ST ERLE   9.72 dB
+nlms    {"mu": 0.1}                      mean FE-ST ERLE  11.48 dB
+nlms    {"mu": 0.2}                      mean FE-ST ERLE  11.65 dB
+nlms    {"mu": 0.3}                      mean FE-ST ERLE  11.38 dB
+nlms    {"mu": 0.5}                      mean FE-ST ERLE  10.87 dB
+nslms   {"mu": 0.01}                     mean FE-ST ERLE   8.41 dB
+nslms   {"mu": 0.03}                     mean FE-ST ERLE  14.95 dB
+nslms   {"mu": 0.1}                      mean FE-ST ERLE  13.86 dB
+kalman  {"A": 0.99, "P0": 1.0, "psi": "prior"} mean FE-ST ERLE  13.24 dB
+kalman  {"A": 0.999, "P0": 1.0, "psi": "prior"} mean FE-ST ERLE  15.09 dB
+kalman  {"A": 0.9995, "P0": 1.0, "psi": "prior"} mean FE-ST ERLE  15.30 dB
+wrls    {"alpha": 0.95}                  mean FE-ST ERLE  16.43 dB
+wrls    {"alpha": 0.98}                  mean FE-ST ERLE  17.36 dB
+wrls    {"alpha": 0.995}                 mean FE-ST ERLE  17.63 dB
+wrls    {"alpha": 0.999}                 mean FE-ST ERLE  17.51 dB
+{
+ "nlms": {
+  "params": {
+   "mu": 0.2
+  },
+  "erle": 11.647909261225983
+ },
+ "nslms": {
+  "params": {
+   "mu": 0.03
+  },
+  "erle": 14.949917318277288
+ },
+ "kalman": {
+  "params": {
+   "A": 0.9995,
+   "P0": 1.0,
+   "psi": "prior"
+  },
+  "erle": 15.300963115943562
+ },
+ "wrls": {
+  "params": {
+   "alpha": 0.995
+  },
+  "erle": 17.626579763443534
+ },
+ "convergence": {
+  "nlms": {
+   "steady_erle_db": 26.943880372528575,
+   "time_to_10db_s": 0.375
+  },
+  "nslms": {
+   "steady_erle_db": 27.81916006321775,
+   "time_to_10db_s": 0.8374999999999999
+  },
+  "kalman": {
+   "steady_erle_db": 23.994720610431237,
+   "time_to_10db_s": 0.0625
+  },
+  "wrls": {
+   "steady_erle_db": 34.153084389489045,
+   "time_to_10db_s": 0.05
+  }
+ },
+ "P0_pass": true
+}
+P0_pass

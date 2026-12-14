@@ -1,0 +1,15 @@
+A2 pilot started Mon 12/07/2026  5:34:46.71 
+train seed 0 kalman beta 1 exit 0 Mon 12/07/2026  5:53:19.44 
+train seed 0 kalman beta 4 exit 0 Mon 12/07/2026  6:03:23.22 
+train seed 0 kalman beta 10 exit 0 Mon 12/07/2026  6:21:59.86 
+train seed 0 nlms beta 1 exit 0 Mon 12/07/2026  6:40:42.89 
+train seed 0 nlms beta 4 exit 0 Mon 12/07/2026  6:59:20.42 
+train seed 0 nlms beta 10 exit 0 Mon 12/07/2026  7:17:59.30 
+train seed 1 kalman beta 1 exit 0 Mon 12/07/2026  7:33:34.50 
+train seed 1 kalman beta 4 exit 0 Mon 12/07/2026  7:52:09.85 
+train seed 1 kalman beta 10 exit 0 Mon 12/07/2026  8:01:40.85 
+train seed 1 nlms beta 1 exit 0 Mon 12/07/2026  8:20:14.06 
+train seed 1 nlms beta 4 exit 0 Mon 12/07/2026  8:38:49.53 
+train seed 1 nlms beta 10 exit 0 Mon 12/07/2026  8:56:19.27 
+synthetic evaluation done Mon 12/07/2026  9:26:32.45 
+A2 pilot ALL DONE Mon 12/07/2026  9:40:43.94 

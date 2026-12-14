@@ -1,0 +1,52 @@
+full study started Tue 12/08/2026  1:28:45.77 
+blind test set download exit 2 Tue 12/08/2026  1:43:02.10 
+blind scoring waiting for the full study Tue 12/08/2026  1:43:10.97 
+train A2b4 nslms seed 0 exit 0 Tue 12/08/2026  1:55:40.77 
+train A2b4 wrls seed 0 exit 0 Tue 12/08/2026  2:13:21.92 
+train A2b4 nslms seed 1 exit 0 Tue 12/08/2026  2:30:28.75 
+train A2b4 wrls seed 1 exit 0 Tue 12/08/2026  2:47:34.79 
+train A2b4 nslms seed 2 exit 0 Tue 12/08/2026  2:59:07.91 
+train A2b4 wrls seed 2 exit 0 Tue 12/08/2026  3:16:12.69 
+train A2b4 nslms seed 3 exit 0 Tue 12/08/2026  3:33:17.96 
+train A2b4 wrls seed 3 exit 0 Tue 12/08/2026  3:50:21.69 
+train A2b4 nslms seed 4 exit 0 Tue 12/08/2026  4:06:53.42 
+train A2b4 wrls seed 4 exit 0 Tue 12/08/2026  4:23:58.89 
+train A2b4 nslms seed 5 exit 0 Tue 12/08/2026  4:41:03.80 
+train A2b4 wrls seed 5 exit 0 Tue 12/08/2026  4:58:09.17 
+train RES "E,X" kalman seed 4 exit 0 Tue 12/08/2026  5:14:33.23 
+train RES "E,D" kalman seed 4 exit 0 Tue 12/08/2026  5:26:36.61 
+train RES "E,X" nslms seed 4 exit 0 Tue 12/08/2026  5:38:38.10 
+train RES "E,D" nslms seed 4 exit 0 Tue 12/08/2026  5:53:51.05 
+train RES "E,X" wrls seed 4 exit 0 Tue 12/08/2026  6:10:48.20 
+train RES "E,D" wrls seed 4 exit 0 Tue 12/08/2026  6:27:07.93 
+train RES "E,X" kalman seed 5 exit 0 Tue 12/08/2026  6:42:50.24 
+train RES "E,D" kalman seed 5 exit 0 Tue 12/08/2026  6:53:17.23 
+train RES "E,X" nslms seed 5 exit 0 Tue 12/08/2026  7:09:35.54 
+train RES "E,D" nslms seed 5 exit 0 Tue 12/08/2026  7:25:58.50 
+train RES "E,X" wrls seed 5 exit 0 Tue 12/08/2026  7:36:33.18 
+train RES "E,D" wrls seed 5 exit 0 Tue 12/08/2026  7:53:01.96 
+train A2 no-aug seed 0 exit 0 Tue 12/08/2026  8:10:32.24 
+train RES E+X loss+aug seed 0 exit 0 Tue 12/08/2026  8:28:05.11 
+train RES E+X+D loss+aug seed 0 exit 0 Tue 12/08/2026  8:39:42.69 
+train A2 no-aug seed 1 exit 0 Tue 12/08/2026  8:52:45.02 
+train RES E+X loss+aug seed 1 exit 0 Tue 12/08/2026  9:02:40.72 
+train RES E+X+D loss+aug seed 1 exit 0 Tue 12/08/2026  9:12:40.94 
+train A2 no-aug seed 2 exit 0 Tue 12/08/2026  9:29:32.46 
+train RES E+X loss+aug seed 2 exit 0 Tue 12/08/2026  9:44:16.29 
+train RES E+X+D loss+aug seed 2 exit 0 Tue 12/08/2026 10:00:59.82 
+train A2 no-aug seed 3 exit 0 Tue 12/08/2026 10:14:10.87 
+train RES E+X loss+aug seed 3 exit 0 Tue 12/08/2026 10:30:34.02 
+train RES E+X+D loss+aug seed 3 exit 0 Tue 12/08/2026 10:44:57.07 
+train A2b1 seed 2 exit 0 Tue 12/08/2026 10:56:27.64 
+train A2b1 seed 3 exit 0 Tue 12/08/2026 11:13:29.78 
+training done Tue 12/08/2026 11:13:29.79 
+synthetic evaluation exit 0 Tue 12/08/2026 12:47:16.20 
+blind test set could not be prepared, blind scoring skipped 
+held-out scoring exit 0 Tue 12/08/2026 13:52:16.33 
+full study ALL DONE Tue 12/08/2026 13:52:16.34 
+blind test set check exit 0 Tue 12/08/2026 13:53:12.31 
+held-out A2 scoring waiting for the blind scoring Tue 12/08/2026 17:58:31.88 
+blind test set scoring exit 0 Tue 12/08/2026 19:38:37.06 
+blind scoring ALL DONE Tue 12/08/2026 19:38:37.08 
+held-out A2 scoring exit 0 Tue 12/08/2026 19:58:08.77 
+held-out A2 scoring ALL DONE Tue 12/08/2026 19:58:08.79 

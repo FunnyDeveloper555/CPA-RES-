@@ -1,0 +1,230 @@
+kalman_EDY_s0 test: 1080 clips
+kalman_EDY_s0 delay: 600 clips
+kalman_EDY_s0 neonly: 200 clips
+kalman_ED_s0 test: 1080 clips
+kalman_ED_s0 delay: 600 clips
+kalman_ED_s0 neonly: 200 clips
+kalman_EX_s0 test: 1080 clips
+kalman_EX_s0 delay: 600 clips
+kalman_EX_s0 neonly: 200 clips
+kalman_E_s0 test: 1080 clips
+kalman_E_s0 delay: 600 clips
+kalman_E_s0 neonly: 200 clips
+nslms_EDY_s0 test: 1080 clips
+nslms_EDY_s0 delay: 600 clips
+nslms_EDY_s0 neonly: 200 clips
+nslms_ED_s0 test: 1080 clips
+nslms_ED_s0 delay: 600 clips
+nslms_ED_s0 neonly: 200 clips
+nslms_EX_s0 test: 1080 clips
+nslms_EX_s0 delay: 600 clips
+nslms_EX_s0 neonly: 200 clips
+nslms_E_s0 test: 1080 clips
+nslms_E_s0 delay: 600 clips
+nslms_E_s0 neonly: 200 clips
+wrls_EDY_s0 test: 1080 clips
+wrls_EDY_s0 delay: 600 clips
+wrls_EDY_s0 neonly: 200 clips
+wrls_ED_s0 test: 1080 clips
+wrls_ED_s0 delay: 600 clips
+wrls_ED_s0 neonly: 200 clips
+wrls_EX_s0 test: 1080 clips
+wrls_EX_s0 delay: 600 clips
+wrls_EX_s0 neonly: 200 clips
+wrls_E_s0 test: 1080 clips
+wrls_E_s0 delay: 600 clips
+wrls_E_s0 neonly: 200 clips
+- pre-convergence · erle_pre: -2.145 [-2.804, -1.526] (n=540; seeds -2.145)
+- after path change · erle_chg: -0.871 [-1.998, +0.210] (n=161; seeds -0.871)
+- after path change · pesq_dt: -0.006 [-0.015, +0.004] (n=270; seeds -0.006)
+- delay error >= 10 ms · erle_post: +4.116 [+3.046, +5.190] (n=400; seeds +4.116)
+- delay error >= 10 ms · pesq_dt: +0.017 [+0.009, +0.025] (n=400; seeds +0.017)
+- T60 0.9 s, converged, no NL · erle_post: +3.427 [+1.797, +5.365] (n=30; seeds +3.427)
+- T60 0.9 s, converged, no NL · pesq_dt: +0.004 [-0.023, +0.031] (n=30; seeds +0.004)
+
+P1 check (wrls): pesq_dt: spread 0.024 (threshold 0.05); erle_post: spread 4.327 (threshold 1.0)
+  pesq_dt stratum means: NL none +0.005, NL mild -0.006, NL strong +0.004, T60 0.2 +0.010, T60 0.9 -0.001, path change -0.006, no change +0.008, delay 0 ms +0.012, delay 10 ms +0.018, delay 30 ms +0.016
+  erle_post stratum means: NL none +0.967, NL mild +0.259, NL strong +0.595, T60 0.2 +0.659, T60 0.9 +1.252, path change -0.123, no change +1.338, delay 0 ms +0.740, delay 10 ms +4.028, delay 30 ms +4.203
+
+## wrls: Y on top of E+D (C2)
+- ΔSNR noisy: +0.169 [+0.067, +0.268] (n=540; seeds +0.169)
+- PESQ DT clean: -0.059 [-0.071, -0.048] (n=540; seeds -0.059)
+- ERLE post clean: +1.090 [+0.606, +1.574] (n=540; seeds +1.090)
+
+## C3: spread of DT PESQ across input sets (E, E+X, E+D)
+
+- spread(nlms) − spread(kalman) = +0.037, 95 % CI low +0.021
+- spread(nlms) − spread(wrls) = -0.029, 95 % CI low -0.041
+
+## Verdicts
+
+```
+{
+ "kalman H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": true
+ },
+ "kalman H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "kalman C1 sign flip": false,
+ "kalman P1 go": true,
+ "kalman C2": false,
+ "nlms H1 (X wins somewhere)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nlms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": true
+ },
+ "nlms C1 sign flip": false,
+ "nlms P1 go": true,
+ "nlms C2": false,
+ "nslms H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": true
+ },
+ "nslms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nslms C1 sign flip": false,
+ "nslms P1 go": true,
+ "nslms C2": false,
+ "wrls H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": true
+ },
+ "wrls H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "wrls C1 sign flip": false,
+ "wrls P1 go": true,
+ "wrls C2": false,
+ "C3": false
+}
+```
+skip (exists) C:\data\res_study_runs\stageB\kalman_EDY_s0\eval.csv
+kalman_EDY_s1 test: 1080 clips
+kalman_EDY_s1 delay: 600 clips
+kalman_EDY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\kalman_ED_s0\eval.csv
+kalman_ED_s1 test: 1080 clips
+kalman_ED_s1 delay: 600 clips
+kalman_ED_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\kalman_EX_s0\eval.csv
+kalman_EX_s1 test: 1080 clips
+kalman_EX_s1 delay: 600 clips
+kalman_EX_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\kalman_E_s0\eval.csv
+kalman_E_s1 test: 1080 clips
+kalman_E_s1 delay: 600 clips
+kalman_E_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\nslms_EDY_s0\eval.csv
+nslms_EDY_s1 test: 1080 clips
+nslms_EDY_s1 delay: 600 clips
+nslms_EDY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\nslms_ED_s0\eval.csv
+nslms_ED_s1 test: 1080 clips
+nslms_ED_s1 delay: 600 clips
+nslms_ED_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\nslms_EX_s0\eval.csv
+nslms_EX_s1 test: 1080 clips
+nslms_EX_s1 delay: 600 clips
+nslms_EX_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\nslms_E_s0\eval.csv
+nslms_E_s1 test: 1080 clips
+nslms_E_s1 delay: 600 clips
+nslms_E_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\wrls_EDY_s0\eval.csv
+wrls_EDY_s1 test: 1080 clips
+wrls_EDY_s1 delay: 600 clips
+wrls_EDY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\wrls_ED_s0\eval.csv
+wrls_ED_s1 test: 1080 clips
+wrls_ED_s1 delay: 600 clips
+wrls_ED_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\wrls_EX_s0\eval.csv
+wrls_EX_s1 test: 1080 clips
+wrls_EX_s1 delay: 600 clips
+wrls_EX_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageB\wrls_E_s0\eval.csv
+wrls_E_s1 test: 1080 clips
+wrls_E_s1 delay: 600 clips
+wrls_E_s1 neonly: 200 clips
+- pre-convergence · erle_pre: -2.350 [-2.922, -1.825] (n=540; seeds -2.145, -2.555)
+- after path change · erle_chg: -0.104 [-1.019, +0.779] (n=161; seeds -0.871, +0.663)
+- after path change · pesq_dt: +0.042 [+0.034, +0.051] (n=270; seeds -0.006, +0.090)
+- delay error >= 10 ms · erle_post: +4.493 [+3.577, +5.400] (n=400; seeds +4.116, +4.871)
+- delay error >= 10 ms · pesq_dt: +0.054 [+0.047, +0.061] (n=400; seeds +0.017, +0.090)
+- T60 0.9 s, converged, no NL · erle_post: +2.455 [+0.787, +4.134] (n=30; seeds +3.427, +1.482)
+- T60 0.9 s, converged, no NL · pesq_dt: +0.054 [+0.034, +0.073] (n=30; seeds +0.004, +0.104)
+
+P1 check (wrls): pesq_dt: spread 0.035 (threshold 0.05); erle_post: spread 5.409 (threshold 1.0)
+  pesq_dt stratum means: NL none +0.056, NL mild +0.043, NL strong +0.049, T60 0.2 +0.049, T60 0.9 +0.047, path change +0.042, no change +0.057, delay 0 ms +0.059, delay 10 ms +0.071, delay 30 ms +0.036
+  erle_post stratum means: NL none +0.427, NL mild -0.199, NL strong -0.173, T60 0.2 -0.048, T60 0.9 +0.482, path change -0.810, no change +0.847, delay 0 ms +0.324, delay 10 ms +4.387, delay 30 ms +4.599
+
+## wrls: Y on top of E+D (C2)
+- ΔSNR noisy: -0.032 [-0.095, +0.029] (n=540; seeds +0.169, -0.232)
+- PESQ DT clean: -0.013 [-0.021, -0.005] (n=540; seeds -0.059, +0.033)
+- ERLE post clean: +0.081 [-0.255, +0.409] (n=540; seeds +1.090, -0.929)
+
+## C3: spread of DT PESQ across input sets (E, E+X, E+D)
+
+- spread(nlms) − spread(kalman) = +0.025, 95 % CI low +0.011
+- spread(nlms) − spread(wrls) = +0.007, 95 % CI low -0.004
+
+## Verdicts
+
+```
+{
+ "kalman H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": false
+ },
+ "kalman H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "kalman C1 sign flip": false,
+ "kalman P1 go": true,
+ "kalman C2": false,
+ "nlms H1 (X wins somewhere)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nlms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": true
+ },
+ "nlms C1 sign flip": false,
+ "nlms P1 go": true,
+ "nlms C2": false,
+ "nslms H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": true
+ },
+ "nslms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nslms C1 sign flip": false,
+ "nslms P1 go": true,
+ "nslms C2": false,
+ "wrls H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": true
+ },
+ "wrls H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "wrls C1 sign flip": false,
+ "wrls P1 go": true,
+ "wrls C2": false,
+ "C3": false
+}
+```

@@ -1,0 +1,137 @@
+nlms_EDY_s0 test: 1080 clips
+nlms_EDY_s0 delay: 600 clips
+nlms_EDY_s0 neonly: 200 clips
+nlms_ED_s0 test: 1080 clips
+nlms_ED_s0 delay: 600 clips
+nlms_ED_s0 neonly: 200 clips
+nlms_EXDY_s0 test: 1080 clips
+nlms_EXDY_s0 delay: 600 clips
+nlms_EXDY_s0 neonly: 200 clips
+nlms_EXD_s0 test: 1080 clips
+nlms_EXD_s0 delay: 600 clips
+nlms_EXD_s0 neonly: 200 clips
+nlms_EXY_s0 test: 1080 clips
+nlms_EXY_s0 delay: 600 clips
+nlms_EXY_s0 neonly: 200 clips
+nlms_EX_s0 test: 1080 clips
+nlms_EX_s0 delay: 600 clips
+nlms_EX_s0 neonly: 200 clips
+nlms_EY_s0 test: 1080 clips
+nlms_EY_s0 delay: 600 clips
+nlms_EY_s0 neonly: 200 clips
+nlms_E_s0 test: 1080 clips
+nlms_E_s0 delay: 600 clips
+nlms_E_s0 neonly: 200 clips
+Traceback (most recent call last):
+  File "C:\data\res_study\analyze.py", line 178, in <module>
+    main()
+  File "C:\data\res_study\analyze.py", line 174, in main
+    print('\n'.join(L[-len(verdict) - 6:]))
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0394' in position 33: character maps to <undefined>
+skip (exists) C:\data\res_study_runs\stageA\nlms_EDY_s0\eval.csv
+nlms_EDY_s1 test: 1080 clips
+nlms_EDY_s1 delay: 600 clips
+nlms_EDY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_ED_s0\eval.csv
+nlms_ED_s1 test: 1080 clips
+nlms_ED_s1 delay: 600 clips
+nlms_ED_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXDY_s0\eval.csv
+nlms_EXDY_s1 test: 1080 clips
+nlms_EXDY_s1 delay: 600 clips
+nlms_EXDY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXD_s0\eval.csv
+nlms_EXD_s1 test: 1080 clips
+nlms_EXD_s1 delay: 600 clips
+nlms_EXD_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXY_s0\eval.csv
+nlms_EXY_s1 test: 1080 clips
+nlms_EXY_s1 delay: 600 clips
+nlms_EXY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EX_s0\eval.csv
+nlms_EX_s1 test: 1080 clips
+nlms_EX_s1 delay: 600 clips
+nlms_EX_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EY_s0\eval.csv
+nlms_EY_s1 test: 1080 clips
+nlms_EY_s1 delay: 600 clips
+nlms_EY_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_E_s0\eval.csv
+nlms_E_s1 test: 1080 clips
+nlms_E_s1 delay: 600 clips
+nlms_E_s1 neonly: 200 clips
+Traceback (most recent call last):
+  File "C:\data\res_study\analyze.py", line 178, in <module>
+    main()
+  File "C:\data\res_study\analyze.py", line 174, in main
+    print('\n'.join(L[-len(verdict) - 6:]))
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u0394' in position 33: character maps to <undefined>
+skip (exists) C:\data\res_study_runs\stageA\nlms_EDY_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_EDY_s1\eval.csv
+nlms_EDY_s2 test: 1080 clips
+nlms_EDY_s2 delay: 600 clips
+nlms_EDY_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_ED_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_ED_s1\eval.csv
+nlms_ED_s2 test: 1080 clips
+nlms_ED_s2 delay: 600 clips
+nlms_ED_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXDY_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXDY_s1\eval.csv
+nlms_EXDY_s2 test: 1080 clips
+nlms_EXDY_s2 delay: 600 clips
+nlms_EXDY_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXD_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXD_s1\eval.csv
+nlms_EXD_s2 test: 1080 clips
+nlms_EXD_s2 delay: 600 clips
+nlms_EXD_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXY_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_EXY_s1\eval.csv
+nlms_EXY_s2 test: 1080 clips
+nlms_EXY_s2 delay: 600 clips
+nlms_EXY_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EX_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_EX_s1\eval.csv
+nlms_EX_s2 test: 1080 clips
+nlms_EX_s2 delay: 600 clips
+nlms_EX_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_EY_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_EY_s1\eval.csv
+nlms_EY_s2 test: 1080 clips
+nlms_EY_s2 delay: 600 clips
+nlms_EY_s2 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\stageA\nlms_E_s0\eval.csv
+skip (exists) C:\data\res_study_runs\stageA\nlms_E_s1\eval.csv
+nlms_E_s2 test: 1080 clips
+nlms_E_s2 delay: 600 clips
+nlms_E_s2 neonly: 200 clips
+## nlms: Y on top of E+D (C2)
+- ΔSNR noisy: +0.101 [+0.052, +0.149] (n=540; seeds +0.262, +0.090, -0.050)
+- PESQ DT clean: +0.042 [+0.035, +0.048] (n=540; seeds +0.052, +0.039, +0.034)
+- ERLE post clean: -0.325 [-0.613, -0.028] (n=540; seeds -0.405, -0.388, -0.181)
+
+
+## Verdicts
+
+```
+{
+ "nlms H1 (X wins somewhere)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nlms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": true
+ },
+ "nlms C1 sign flip": false,
+ "nlms P1 go": true,
+ "nlms C2": false
+}
+```

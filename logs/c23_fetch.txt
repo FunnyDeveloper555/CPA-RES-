@@ -1,0 +1,3 @@
+datasets/blind_test_set_icassp2023: 1600 wav files, 1600 to download
+  after folder pull: 0 left (2045 s)
+DONE: clips {'doubletalk': 300, 'farend-singletalk': 300, 'nearend-singletalk': 200}; 1600/1600 files valid (5.36 GB), 2045 s

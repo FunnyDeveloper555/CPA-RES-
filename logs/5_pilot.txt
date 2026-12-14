@@ -1,0 +1,26 @@
+ 
+nlms_EX_s0: already done, skipping
+nlms_ED_s0: already done, skipping
+skip (exists) C:\data\res_study_runs\pilot\nlms_ED_s0\eval.csv
+skip (exists) C:\data\res_study_runs\pilot\nlms_EX_s0\eval.csv
+P1 check (nlms): pesq_dt: spread 0.043 (threshold 0.05); erle_post: spread 6.567 (threshold 1.0)
+  pesq_dt stratum means: NL none -0.092, NL mild -0.078, NL strong -0.050, T60 0.2 -0.088, T60 0.9 -0.053, path change -0.058, no change -0.089
+  erle_post stratum means: NL none +1.310, NL mild -0.712, NL strong -5.258, T60 0.2 -2.547, T60 0.9 -1.649, path change -3.629, no change +0.522
+
+
+## Verdicts
+
+```
+{
+ "nlms H1 (X wins somewhere)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nlms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": true
+ },
+ "nlms C1 sign flip": false,
+ "nlms P1 go": true
+}
+```

@@ -1,0 +1,28 @@
+datasets/blind_test_set_icassp2022: 1600 wav files, 1600 to download
+  after folder pull: 1600 left (609 s)
+  retry 1: 1600 left (688 s)
+  retry 2: 1600 left (767 s)
+  retry 3: 1600 left (856 s)
+DONE: clips {'doubletalk': 300, 'farend-singletalk': 300, 'nearend-singletalk': 200}; 0/1600 files valid (4.23 GB), 856 s
+  not valid: doubletalk 01a6abc2-a056-4e5e-88fc-e4eb511f2099_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 01a6abc2-a056-4e5e-88fc-e4eb511f2099_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 01a6abc2-a056-4e5e-88fc-e4eb511f2099_doubletalk_lpb.wav
+  not valid: doubletalk 01a6abc2-a056-4e5e-88fc-e4eb511f2099_doubletalk_mic.wav
+  not valid: doubletalk 03QIfge0lkmxrG7osEW8Gw_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 03QIfge0lkmxrG7osEW8Gw_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 09463c4d-37a5-461c-b29e-a65d712e0719_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 09463c4d-37a5-461c-b29e-a65d712e0719_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 0VOumhCh00eH22KSGx005w_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 0VOumhCh00eH22KSGx005w_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 0c0RkyDyfkiAAp00V1qazQ_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 0c0RkyDyfkiAAp00V1qazQ_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 0e9PDGdSnE2cPRJjUQnGZw_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 0e9PDGdSnE2cPRJjUQnGZw_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 0e9a9c23-4867-41d4-85b3-d3236ad20f6c_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 0e9a9c23-4867-41d4-85b3-d3236ad20f6c_doubletalk-with-movement_mic.wav
+  not valid: doubletalk 0e9a9c23-4867-41d4-85b3-d3236ad20f6c_doubletalk_lpb.wav
+  not valid: doubletalk 0e9a9c23-4867-41d4-85b3-d3236ad20f6c_doubletalk_mic.wav
+  not valid: doubletalk 0eb7vmjuMkmwVT50Cu34jg_doubletalk-with-movement_lpb.wav
+  not valid: doubletalk 0eb7vmjuMkmwVT50Cu34jg_doubletalk-with-movement_mic.wav
+datasets/blind_test_set_icassp2022: 1600 wav files, 0 to download
+DONE: clips {'doubletalk': 300, 'farend-singletalk': 300, 'nearend-singletalk': 200}; 1600/1600 files valid (4.23 GB), 1 s

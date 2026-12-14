@@ -1,0 +1,2 @@
+datasets/synthetic/nearend_speech: 10000 files, 0 still Git-LFS placeholders
+DONE: 10000/10000 files are audio (3.20 GB), 1 s

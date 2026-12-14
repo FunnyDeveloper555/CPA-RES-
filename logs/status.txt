@@ -1,0 +1,12 @@
+pilot started Wed 12/02/2026  6:56:23.43 
+1_fetch exit 0 Wed 12/02/2026  6:56:24.67 
+2_check exit 0 Wed 12/02/2026  6:56:39.18 
+3_p0 exit 0 Wed 12/02/2026  7:07:06.12 
+4_data val exit 0 
+4_data test exit 0 
+4_data delay exit 0 
+4_data train exit 0 
+4_data neonly exit 0 
+4_data done Wed 12/02/2026 13:19:47.05 
+5_pilot exit 0 Wed 12/02/2026 13:19:58.95 
+ALL DONE Wed 12/02/2026 13:19:58.95 

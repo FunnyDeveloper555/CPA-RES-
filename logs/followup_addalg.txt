@@ -1,0 +1,38 @@
+kalmandtd: parameters of kalman = {'A': 0.9995, 'P0': 1.0, 'psi': 'prior'}
+  train: 200/4000
+  train: 400/4000
+  train: 600/4000
+  train: 800/4000
+  train: 1000/4000
+  train: 1200/4000
+  train: 1400/4000
+  train: 1600/4000
+  train: 1800/4000
+  train: 2000/4000
+  train: 2200/4000
+  train: 2400/4000
+  train: 2600/4000
+  train: 2800/4000
+  train: 3000/4000
+  train: 3200/4000
+  train: 3400/4000
+  train: 3600/4000
+  train: 3800/4000
+  train: 4000/4000
+train: 4000 clips (4000 new)
+  val: 200/400
+  val: 400/400
+val: 400 clips (400 new)
+  test: 200/1080
+  test: 400/1080
+  test: 600/1080
+  test: 800/1080
+  test: 1000/1080
+test: 1080 clips (1080 new)
+  delay: 200/600
+  delay: 400/600
+  delay: 600/600
+delay: 600 clips (600 new)
+  neonly: 200/200
+neonly: 200 clips (200 new)
+DONE

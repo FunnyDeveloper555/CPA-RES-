@@ -1,0 +1,10 @@
+datasets/real: 4530 GUIDs, 2594 eligible and not used before
+  40/300 valid, 0 skipped (16 s)
+  80/300 valid, 0 skipped (31 s)
+  120/300 valid, 0 skipped (46 s)
+  160/300 valid, 0 skipped (61 s)
+  200/300 valid, 0 skipped (80 s)
+  240/300 valid, 0 skipped (94 s)
+  280/300 valid, 0 skipped (108 s)
+  300/300 valid, 0 skipped (123 s)
+DONE: 300 GUIDs fixed in C:\data\res_study_data\real_confirm_guids.json (548 MB), 0 skipped, 123 s

@@ -1,0 +1,18 @@
+{
+ "data": "C:\\data\\res_study_data",
+ "alg": "nlms",
+ "inputs": "E,D",
+ "seed": 0,
+ "epochs": 10,
+ "batch": 16,
+ "crop": 4.0,
+ "n_train": 1000,
+ "n_val": 200,
+ "lr": 0.001,
+ "patience": 5,
+ "workers": 4,
+ "out": "C:\\data\\res_study_runs\\pilot",
+ "name": "nlms_ED_s0",
+ "params": 996514,
+ "device": "cuda"
+}

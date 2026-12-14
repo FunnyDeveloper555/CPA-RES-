@@ -1,0 +1,29 @@
+stageA started Wed 12/02/2026 19:47:46.27 
+train seed 0 E exit 0 Wed 12/02/2026 20:02:47.17 
+train seed 0 E,X exit 0 Wed 12/02/2026 20:18:08.56 
+train seed 0 E,D exit 0 Wed 12/02/2026 20:34:04.59 
+train seed 0 E,Y exit 0 Wed 12/02/2026 20:49:55.69 
+train seed 0 E,X,D exit 0 Wed 12/02/2026 21:05:49.45 
+train seed 0 E,X,Y exit 0 Wed 12/02/2026 21:22:16.02 
+train seed 0 E,D,Y exit 0 Wed 12/02/2026 21:38:02.70 
+train seed 0 E,X,D,Y exit 0 Wed 12/02/2026 21:53:52.03 
+seed 0 evaluated Wed 12/02/2026 22:14:35.95 
+train seed 1 E exit 0 Wed 12/02/2026 22:26:36.02 
+train seed 1 E,X exit 0 Wed 12/02/2026 22:42:14.57 
+train seed 1 E,D exit 0 Wed 12/02/2026 22:57:55.04 
+train seed 1 E,Y exit 0 Wed 12/02/2026 23:13:35.38 
+train seed 1 E,X,D exit 0 Wed 12/02/2026 23:29:17.60 
+train seed 1 E,X,Y exit 0 Wed 12/02/2026 23:45:01.55 
+train seed 1 E,D,Y exit 0 Thu 12/03/2026  0:00:46.03 
+train seed 1 E,X,D,Y exit 0 Thu 12/03/2026  0:10:55.60 
+seed 1 evaluated Thu 12/03/2026  0:31:41.84 
+train seed 2 E exit 0 Thu 12/03/2026  0:42:07.69 
+train seed 2 E,X exit 0 Thu 12/03/2026  0:55:13.45 
+train seed 2 E,D exit 0 Thu 12/03/2026  1:10:50.86 
+train seed 2 E,Y exit 0 Thu 12/03/2026  1:26:30.16 
+train seed 2 E,X,D exit 0 Thu 12/03/2026  1:42:12.49 
+train seed 2 E,X,Y exit 0 Thu 12/03/2026  1:58:05.03 
+train seed 2 E,D,Y exit 0 Thu 12/03/2026  2:13:44.17 
+train seed 2 E,X,D,Y exit 0 Thu 12/03/2026  2:31:02.34 
+seed 2 evaluated Thu 12/03/2026  2:51:39.61 
+stageA ALL DONE Thu 12/03/2026  2:51:39.63 

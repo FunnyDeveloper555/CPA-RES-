@@ -1,0 +1,31 @@
+stageB waiting for stage A Thu 12/03/2026  2:22:26.18 
+Stage A mean DT PESQ (noise-free test): E+D+Y 2.000 (3 seeds), E+X+D+Y 1.987 (3 seeds), E+X+Y 1.986 (3 seeds), E+X+D 1.966 (3 seeds), E+D 1.959 (3 seeds), E+X 1.892 (3 seeds), E+Y 1.889 (3 seeds), E 1.726 (3 seeds)
+best of A: E,D,Y
+stageB started, best of A = E,D,Y, Thu 12/03/2026  2:52:27.49 
+train seed 0 nslms E exit 0 Thu 12/03/2026  3:05:04.13 
+train seed 0 nslms E,X exit 0 Thu 12/03/2026  3:22:57.94 
+train seed 0 nslms E,D exit 0 Thu 12/03/2026  3:36:10.39 
+train seed 0 nslms E,D,Y exit 0 Thu 12/03/2026  3:49:28.06 
+train seed 0 kalman E exit 0 Thu 12/03/2026  4:02:07.28 
+train seed 0 kalman E,X exit 0 Thu 12/03/2026  4:18:38.14 
+train seed 0 kalman E,D exit 0 Thu 12/03/2026  4:30:48.36 
+train seed 0 kalman E,D,Y exit 0 Thu 12/03/2026  4:39:16.24 
+train seed 0 wrls E exit 0 Thu 12/03/2026  4:48:22.59 
+train seed 0 wrls E,X exit 0 Thu 12/03/2026  5:04:54.29 
+train seed 0 wrls E,D exit 0 Thu 12/03/2026  5:21:22.30 
+train seed 0 wrls E,D,Y exit 0 Thu 12/03/2026  5:29:53.21 
+seed 0 evaluated Thu 12/03/2026  6:02:30.89 
+train seed 1 nslms E exit 0 Thu 12/03/2026  6:09:53.22 
+train seed 1 nslms E,X exit 0 Thu 12/03/2026  6:22:56.05 
+train seed 1 nslms E,D exit 0 Thu 12/03/2026  6:37:21.16 
+train seed 1 nslms E,D,Y exit 0 Thu 12/03/2026  6:51:05.35 
+train seed 1 kalman E exit 0 Thu 12/03/2026  6:58:41.06 
+train seed 1 kalman E,X exit 0 Thu 12/03/2026  7:06:34.31 
+train seed 1 kalman E,D exit 0 Thu 12/03/2026  7:22:57.91 
+train seed 1 kalman E,D,Y exit 0 Thu 12/03/2026  7:36:14.37 
+train seed 1 wrls E exit 0 Thu 12/03/2026  7:52:34.14 
+train seed 1 wrls E,X exit 0 Thu 12/03/2026  8:08:57.34 
+train seed 1 wrls E,D exit 0 Thu 12/03/2026  8:16:48.83 
+train seed 1 wrls E,D,Y exit 0 Thu 12/03/2026  8:24:42.22 
+seed 1 evaluated Thu 12/03/2026  8:54:01.83 
+stageB ALL DONE Thu 12/03/2026  8:54:01.85 

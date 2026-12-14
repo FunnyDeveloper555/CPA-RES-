@@ -1,0 +1,22 @@
+{
+ "data": "C:\\data\\res_study_data",
+ "alg": "wrls",
+ "inputs": "E,D",
+ "seed": 5,
+ "epochs": 30,
+ "batch": 16,
+ "crop": 4.0,
+ "n_train": 0,
+ "n_val": 200,
+ "lr": 0.001,
+ "patience": 5,
+ "workers": 4,
+ "out": "C:\\data\\res_study_runs\\full",
+ "arch": "res",
+ "beta": 1.0,
+ "aug": 0,
+ "name": "wrls_ED_s5",
+ "tag": "res",
+ "params": 996514,
+ "device": "cuda"
+}

@@ -1,0 +1,38 @@
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate-a2b10_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate-a2b10_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate-a2b1_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate-a2b1_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate-a2b4_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate-a2b4_s1\eval.csv
+kalman_EXD-padr_nogate-a2b4_s2 test: 1080 clips
+kalman_EXD-padr_nogate-a2b4_s2 delay: 600 clips
+kalman_EXD-padr_nogate-a2b4_s2 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b4_s3 test: 1080 clips
+kalman_EXD-padr_nogate-a2b4_s3 delay: 600 clips
+kalman_EXD-padr_nogate-a2b4_s3 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b4_s4 test: 1080 clips
+kalman_EXD-padr_nogate-a2b4_s4 delay: 600 clips
+kalman_EXD-padr_nogate-a2b4_s4 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b4_s5 test: 1080 clips
+kalman_EXD-padr_nogate-a2b4_s5 delay: 600 clips
+kalman_EXD-padr_nogate-a2b4_s5 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-res_wide_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-res_wide_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate-a2b10_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate-a2b10_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate-a2b1_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate-a2b1_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate-a2b4_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate-a2b4_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-res_wide_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-res_wide_s1\eval.csv

@@ -1,0 +1,71 @@
+alg,Model,seed,dir,run,n,pesq_dt
+kalman,A2 no aug (abl.),0,full,kalman_EXD-padr_nogate-a2b4noaug_s0,540,2.106804437990542
+kalman,A2 no aug (abl.),1,full,kalman_EXD-padr_nogate-a2b4noaug_s1,540,2.0942484694498558
+kalman,A2 no aug (abl.),2,full,kalman_EXD-padr_nogate-a2b4noaug_s2,540,2.1118320374577135
+kalman,A2 no aug (abl.),3,full,kalman_EXD-padr_nogate-a2b4noaug_s3,540,2.1209802386937318
+kalman,A2 β=1 (abl.),0,method,kalman_EXD-padr_nogate-a2b1_s0,540,2.2052425927586023
+kalman,A2 β=1 (abl.),1,method,kalman_EXD-padr_nogate-a2b1_s1,540,2.208224529469455
+kalman,A2 β=1 (abl.),2,full,kalman_EXD-padr_nogate-a2b1_s2,540,2.1703400362420964
+kalman,A2 β=1 (abl.),3,full,kalman_EXD-padr_nogate-a2b1_s3,540,2.230499451469492
+kalman,A2 β=4,0,method,kalman_EXD-padr_nogate-a2b4_s0,540,2.018381498919593
+kalman,A2 β=4,1,method,kalman_EXD-padr_nogate-a2b4_s1,540,2.090480907758077
+kalman,A2 β=4,2,method,kalman_EXD-padr_nogate-a2b4_s2,540,2.0744867766344988
+kalman,A2 β=4,3,method,kalman_EXD-padr_nogate-a2b4_s3,540,2.0734390468509107
+kalman,A2 β=4,4,method,kalman_EXD-padr_nogate-a2b4_s4,540,2.0950204577710894
+kalman,A2 β=4,5,method,kalman_EXD-padr_nogate-a2b4_s5,540,2.0988480497289586
+kalman,RES E+D̂,0,stageB,kalman_ED_s0,540,2.1837757525620636
+kalman,RES E+D̂,1,stageB,kalman_ED_s1,540,2.2351095607987155
+kalman,RES E+D̂,2,followup,kalman_ED_s2,540,2.122845338009022
+kalman,RES E+D̂,3,followup,kalman_ED_s3,540,2.2158686050662286
+kalman,RES E+D̂,4,full,kalman_ED_s4,540,2.186624885709197
+kalman,RES E+D̂,5,full,kalman_ED_s5,540,2.1809464048456264
+kalman,RES E+X,0,stageB,kalman_EX_s0,540,2.2375287382690994
+kalman,RES E+X,1,stageB,kalman_EX_s1,540,2.1472844236426885
+kalman,RES E+X,2,followup,kalman_EX_s2,540,2.1592468464816057
+kalman,RES E+X,3,followup,kalman_EX_s3,540,2.2209622058603498
+kalman,RES E+X,4,full,kalman_EX_s4,540,2.2658547635431643
+kalman,RES E+X,5,full,kalman_EX_s5,540,2.222964146622905
+kalman,RES E+X + loss/aug (abl.),0,full,kalman_EX-res-a2b4_s0,540,2.0814197493924036
+kalman,RES E+X + loss/aug (abl.),1,full,kalman_EX-res-a2b4_s1,540,1.992063158750534
+kalman,RES E+X + loss/aug (abl.),2,full,kalman_EX-res-a2b4_s2,540,2.0741813988597304
+kalman,RES E+X + loss/aug (abl.),3,full,kalman_EX-res-a2b4_s3,540,2.0749281150323373
+kalman,RES E+X+D̂ + loss/aug (abl.),0,full,kalman_EXD-res-a2b4_s0,540,2.038605926213441
+kalman,RES E+X+D̂ + loss/aug (abl.),1,full,kalman_EXD-res-a2b4_s1,540,2.0305754326007985
+kalman,RES E+X+D̂ + loss/aug (abl.),2,full,kalman_EXD-res-a2b4_s2,540,2.0802587855745247
+kalman,RES E+X+D̂ + loss/aug (abl.),3,full,kalman_EXD-res-a2b4_s3,540,2.0775766328529075
+nslms,A2 β=4,0,full,nslms_EXD-padr_nogate-a2b4_s0,540,1.9040841967971236
+nslms,A2 β=4,1,full,nslms_EXD-padr_nogate-a2b4_s1,540,1.9430209952372093
+nslms,A2 β=4,2,full,nslms_EXD-padr_nogate-a2b4_s2,540,1.929818184066702
+nslms,A2 β=4,3,full,nslms_EXD-padr_nogate-a2b4_s3,540,1.9426007855821539
+nslms,A2 β=4,4,full,nslms_EXD-padr_nogate-a2b4_s4,540,1.92741602924135
+nslms,A2 β=4,5,full,nslms_EXD-padr_nogate-a2b4_s5,540,1.9471106361459802
+nslms,RES E+D̂,0,stageB,nslms_ED_s0,540,2.030157682409993
+nslms,RES E+D̂,1,stageB,nslms_ED_s1,540,2.0230854383221377
+nslms,RES E+D̂,2,followup,nslms_ED_s2,540,2.0104516201549107
+nslms,RES E+D̂,3,followup,nslms_ED_s3,540,2.0196260103472956
+nslms,RES E+D̂,4,full,nslms_ED_s4,540,2.0627670831150478
+nslms,RES E+D̂,5,full,nslms_ED_s5,540,2.057376202389046
+nslms,RES E+X,0,stageB,nslms_EX_s0,540,2.0938211953198467
+nslms,RES E+X,1,stageB,nslms_EX_s1,540,2.036428842279646
+nslms,RES E+X,2,followup,nslms_EX_s2,540,2.084106015276026
+nslms,RES E+X,3,followup,nslms_EX_s3,540,1.958076356296186
+nslms,RES E+X,4,full,nslms_EX_s4,540,2.0188657310273914
+nslms,RES E+X,5,full,nslms_EX_s5,540,2.080890354624501
+wrls,A2 β=4,0,full,wrls_EXD-padr_nogate-a2b4_s0,540,2.0840451569468885
+wrls,A2 β=4,1,full,wrls_EXD-padr_nogate-a2b4_s1,540,2.102361089874197
+wrls,A2 β=4,2,full,wrls_EXD-padr_nogate-a2b4_s2,540,2.1130544284979504
+wrls,A2 β=4,3,full,wrls_EXD-padr_nogate-a2b4_s3,540,2.1241391941353127
+wrls,A2 β=4,4,full,wrls_EXD-padr_nogate-a2b4_s4,540,2.077334784136878
+wrls,A2 β=4,5,full,wrls_EXD-padr_nogate-a2b4_s5,540,2.138370774851905
+wrls,RES E+D̂,0,stageB,wrls_ED_s0,540,2.21316972595674
+wrls,RES E+D̂,1,stageB,wrls_ED_s1,540,2.109167825513416
+wrls,RES E+D̂,2,followup,wrls_ED_s2,540,2.2361786087354023
+wrls,RES E+D̂,3,followup,wrls_ED_s3,540,2.197257527157112
+wrls,RES E+D̂,4,full,wrls_ED_s4,540,2.2301162944899664
+wrls,RES E+D̂,5,full,wrls_ED_s5,540,2.2285580780771044
+wrls,RES E+X,0,stageB,wrls_EX_s0,540,2.2141969987639674
+wrls,RES E+X,1,stageB,wrls_EX_s1,540,2.2068089564641316
+wrls,RES E+X,2,followup,wrls_EX_s2,540,2.182257878559607
+wrls,RES E+X,3,followup,wrls_EX_s3,540,2.1883387366930642
+wrls,RES E+X,4,full,wrls_EX_s4,540,2.1998846853220906
+wrls,RES E+X,5,full,wrls_EX_s5,540,2.174938181815324

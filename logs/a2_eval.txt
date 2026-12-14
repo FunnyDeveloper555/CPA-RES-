@@ -1,0 +1,137 @@
+kalman_EXD-padr_nogate-a2b10_s0 test: 1080 clips
+kalman_EXD-padr_nogate-a2b10_s0 delay: 600 clips
+kalman_EXD-padr_nogate-a2b10_s0 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b10_s1 test: 1080 clips
+kalman_EXD-padr_nogate-a2b10_s1 delay: 600 clips
+kalman_EXD-padr_nogate-a2b10_s1 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b1_s0 test: 1080 clips
+kalman_EXD-padr_nogate-a2b1_s0 delay: 600 clips
+kalman_EXD-padr_nogate-a2b1_s0 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b1_s1 test: 1080 clips
+kalman_EXD-padr_nogate-a2b1_s1 delay: 600 clips
+kalman_EXD-padr_nogate-a2b1_s1 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b4_s0 test: 1080 clips
+kalman_EXD-padr_nogate-a2b4_s0 delay: 600 clips
+kalman_EXD-padr_nogate-a2b4_s0 neonly: 200 clips
+kalman_EXD-padr_nogate-a2b4_s1 test: 1080 clips
+kalman_EXD-padr_nogate-a2b4_s1 delay: 600 clips
+kalman_EXD-padr_nogate-a2b4_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_nogate_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-padr_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-res_wide_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD-res_wide_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\kalman_EXD_s1\eval.csv
+nlms_EXD-padr_nogate-a2b10_s0 test: 1080 clips
+nlms_EXD-padr_nogate-a2b10_s0 delay: 600 clips
+nlms_EXD-padr_nogate-a2b10_s0 neonly: 200 clips
+nlms_EXD-padr_nogate-a2b10_s1 test: 1080 clips
+nlms_EXD-padr_nogate-a2b10_s1 delay: 600 clips
+nlms_EXD-padr_nogate-a2b10_s1 neonly: 200 clips
+nlms_EXD-padr_nogate-a2b1_s0 test: 1080 clips
+nlms_EXD-padr_nogate-a2b1_s0 delay: 600 clips
+nlms_EXD-padr_nogate-a2b1_s0 neonly: 200 clips
+nlms_EXD-padr_nogate-a2b1_s1 test: 1080 clips
+nlms_EXD-padr_nogate-a2b1_s1 delay: 600 clips
+nlms_EXD-padr_nogate-a2b1_s1 neonly: 200 clips
+nlms_EXD-padr_nogate-a2b4_s0 test: 1080 clips
+nlms_EXD-padr_nogate-a2b4_s0 delay: 600 clips
+nlms_EXD-padr_nogate-a2b4_s0 neonly: 200 clips
+nlms_EXD-padr_nogate-a2b4_s1 test: 1080 clips
+nlms_EXD-padr_nogate-a2b4_s1 delay: 600 clips
+nlms_EXD-padr_nogate-a2b4_s1 neonly: 200 clips
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_nogate_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-padr_s1\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-res_wide_s0\eval.csv
+skip (exists) C:\data\res_study_runs\method\nlms_EXD-res_wide_s1\eval.csv
+## wrls: Δ = (E+X) − (E+D)
+
+- strong NL · erle_post: +1.669 [+1.098, +2.266] (n=180; seeds +0.595, -0.941, +4.295, +2.728)
+- strong NL · pesq_dt: +0.010 [+0.002, +0.019] (n=180; seeds +0.004, +0.095, -0.047, -0.012)
+- pre-convergence · erle_pre: -2.770 [-3.379, -2.198] (n=540; seeds -2.145, -2.555, -3.378, -3.004)
+- after path change · erle_chg: +0.767 [+0.065, +1.452] (n=161; seeds -0.871, +0.663, +2.081, +1.198)
+- after path change · pesq_dt: +0.006 [-0.001, +0.013] (n=270; seeds -0.006, +0.090, -0.047, -0.012)
+- delay error >= 10 ms · erle_post: +4.723 [+3.902, +5.555] (n=400; seeds +4.116, +4.871, +5.407, +4.500)
+- delay error >= 10 ms · pesq_dt: +0.021 [+0.015, +0.026] (n=400; seeds +0.017, +0.090, -0.020, -0.005)
+- T60 0.9 s, converged, no NL · erle_post: +2.386 [+1.458, +3.417] (n=30; seeds +3.427, +1.482, +3.234, +1.403)
+- T60 0.9 s, converged, no NL · pesq_dt: +0.018 [+0.003, +0.034] (n=30; seeds +0.004, +0.104, -0.032, -0.005)
+
+P1 check (wrls): pesq_dt: spread 0.016 (threshold 0.05); erle_post: spread 4.980 (threshold 1.0)
+  pesq_dt stratum means: NL none +0.011, NL mild +0.006, NL strong +0.010, T60 0.2 +0.005, T60 0.9 +0.010, path change +0.006, no change +0.012, delay 0 ms +0.011, delay 10 ms +0.020, delay 30 ms +0.021
+  erle_post stratum means: NL none +0.574, NL mild -0.043, NL strong +1.669, T60 0.2 +0.733, T60 0.9 +1.204, path change +0.196, no change +1.270, delay 0 ms +1.093, delay 10 ms +4.937, delay 30 ms +4.510
+
+## wrls: Y on top of E+D (C2)
+- ΔSNR noisy: -0.184 [-0.252, -0.121] (n=540; seeds +0.169, -0.232)
+- PESQ DT clean: -0.041 [-0.048, -0.033] (n=540; seeds -0.059, +0.033)
+- ERLE post clean: +0.484 [+0.147, +0.816] (n=540; seeds +1.090, -0.929)
+
+## C3: spread of DT PESQ across input sets (E, E+X, E+D)
+
+- spread(nlms) − spread(kalman) = +0.043, 95 % CI low +0.028
+- spread(nlms) − spread(wrls) = +0.019, 95 % CI low +0.009
+
+## Verdicts
+
+```
+{
+ "kalman H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": false
+ },
+ "kalman H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "kalman C1 sign flip": false,
+ "kalman P1 go": true,
+ "kalman C2": false,
+ "kalmandtd H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": true
+ },
+ "kalmandtd H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "kalmandtd C1 sign flip": false,
+ "kalmandtd P1 go": true,
+ "nlms H1 (X wins somewhere)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nlms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": true
+ },
+ "nlms C1 sign flip": false,
+ "nlms P1 go": true,
+ "nlms C2": false,
+ "nslms H1 (X wins somewhere)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nslms H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "nslms C1 sign flip": false,
+ "nslms P1 go": true,
+ "nslms C2": false,
+ "wrls H1 (X wins somewhere)": {
+  "erle": true,
+  "pesq": false
+ },
+ "wrls H2 (D wins at long T60)": {
+  "erle": false,
+  "pesq": false
+ },
+ "wrls C1 sign flip": false,
+ "wrls P1 go": true,
+ "wrls C2": false,
+ "C3": true
+}
+```

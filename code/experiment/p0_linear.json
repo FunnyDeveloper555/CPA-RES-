@@ -1,0 +1,47 @@
+{
+ "nlms": {
+  "params": {
+   "mu": 0.2
+  },
+  "erle": 11.647909261225983
+ },
+ "nslms": {
+  "params": {
+   "mu": 0.03
+  },
+  "erle": 14.949917318277288
+ },
+ "kalman": {
+  "params": {
+   "A": 0.9995,
+   "P0": 1.0,
+   "psi": "prior"
+  },
+  "erle": 15.300963115943562
+ },
+ "wrls": {
+  "params": {
+   "alpha": 0.995
+  },
+  "erle": 17.626579763443534
+ },
+ "convergence": {
+  "nlms": {
+   "steady_erle_db": 26.943880372528575,
+   "time_to_10db_s": 0.375
+  },
+  "nslms": {
+   "steady_erle_db": 27.81916006321775,
+   "time_to_10db_s": 0.8374999999999999
+  },
+  "kalman": {
+   "steady_erle_db": 23.994720610431237,
+   "time_to_10db_s": 0.0625
+  },
+  "wrls": {
+   "steady_erle_db": 34.153084389489045,
+   "time_to_10db_s": 0.05
+  }
+ },
+ "P0_pass": true
+}

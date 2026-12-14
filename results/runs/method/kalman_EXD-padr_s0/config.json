@@ -1,0 +1,19 @@
+{
+ "data": "C:\\data\\res_study_data",
+ "alg": "kalman",
+ "inputs": "E,X,D",
+ "seed": 0,
+ "epochs": 30,
+ "batch": 16,
+ "crop": 4.0,
+ "n_train": 0,
+ "n_val": 200,
+ "lr": 0.001,
+ "patience": 5,
+ "workers": 4,
+ "out": "C:\\data\\res_study_runs\\method",
+ "arch": "padr",
+ "name": "kalman_EXD-padr_s0",
+ "params": 1202916,
+ "device": "cuda"
+}

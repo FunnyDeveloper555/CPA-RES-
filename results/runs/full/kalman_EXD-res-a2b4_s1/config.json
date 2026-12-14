@@ -1,0 +1,22 @@
+{
+ "data": "C:\\data\\res_study_data",
+ "alg": "kalman",
+ "inputs": "E,X,D",
+ "seed": 1,
+ "epochs": 30,
+ "batch": 16,
+ "crop": 4.0,
+ "n_train": 0,
+ "n_val": 200,
+ "lr": 0.001,
+ "patience": 5,
+ "workers": 4,
+ "out": "C:\\data\\res_study_runs\\full",
+ "arch": "res",
+ "beta": 4.0,
+ "aug": 1,
+ "name": "kalman_EXD-res-a2b4_s1",
+ "tag": "res-a2b4",
+ "params": 996514,
+ "device": "cuda"
+}

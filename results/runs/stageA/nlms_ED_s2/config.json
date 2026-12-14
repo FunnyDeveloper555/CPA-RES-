@@ -1,0 +1,18 @@
+{
+ "data": "C:\\data\\res_study_data",
+ "alg": "nlms",
+ "inputs": "E,D",
+ "seed": 2,
+ "epochs": 30,
+ "batch": 16,
+ "crop": 4.0,
+ "n_train": 0,
+ "n_val": 200,
+ "lr": 0.001,
+ "patience": 5,
+ "workers": 4,
+ "out": "C:\\data\\res_study_runs\\stageA",
+ "name": "nlms_ED_s2",
+ "params": 996514,
+ "device": "cuda"
+}
